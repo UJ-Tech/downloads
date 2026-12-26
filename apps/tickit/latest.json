@@ -1,0 +1,12 @@
+{
+  "slug": "tickit",
+  "name": "Tickit",
+  "version": "1.0.1",
+  "versionCode": 6,
+  "tag": "v1.0.1",
+  "apkUrl": "https://downloads.ujjwalit.co.in/apps/tickit/tickit-1.0.1.apk",
+  "sha256": "4f72efc699364f92216c21a42dece70cbf2dc0ab68fb06bb1a0803d922ea6ae8",
+  "sizeBytes": 102592843,
+  "notes": "# Tickit 1.0.1\n\nReleased 2026-12-26\n\n## What's changed\n\n- Bump version to 1.0.1 and versionCode to 2 (80e09d5)\n- Publish downloads to a dedicated static repo instead of FTP (5d96c62)\n- Run the gitleaks CLI instead of the licensed action (53623e9)\n- Simplify release pipeline for a private Free repository (a2ab54e)\n- Limit Dependabot to minor and patch updates (6a18077)\n- Ship public downloads, OTA update checks, and Render hardening (5f6cc85)\n- Correct contributor identity to Daksh Dixit (e1453d4)\n- Keep slide-to-start labels readable over the thumb (612d52a)\n- Ship onboarding, OTA updates, tagged releases, and contributor docs (b6d6d85)\n\n**Full changelog:** see the [GitHub releases](https://github.com/UJ-Tech/TickIt/releases).",
+  "publishedAt": "2026-12-26T21:44:10.900Z"
+}
