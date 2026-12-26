@@ -1,0 +1,16 @@
+# Shared headers for the downloads site (Netlify `_headers` at the repo root).
+# One file serves every app folder: apps/<slug>/latest.json and apps/<slug>/*.apk.
+
+# The website and the in-app updater read manifests cross-origin and must never
+# see a cached version.
+/apps/*/latest.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: no-store, max-age=0
+
+# APKs are immutable once published, so they can be cached for a year.
+/apps/*/*.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: public, max-age=31536000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
